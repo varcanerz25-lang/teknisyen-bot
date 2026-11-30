@@ -1,12 +1,17 @@
 {
 "errors": {
 "Kariyer Kapısı": {
-"count": 29,
+"count": 30,
 "last": "ConnectTimeout: HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr',",
 "notified": true
 },
+"Resmî Gazete": {
+"count": 1,
+"last": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=45)",
+"notified": false
+},
 "SBB Kamu İlanları": {
-"count": 29,
+"count": 30,
 "last": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
 "notified": true
 }
