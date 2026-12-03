@@ -1,12 +1,12 @@
 {
 "errors": {
 "Kariyer Kapısı": {
-"count": 57,
+"count": 58,
 "last": "ConnectTimeout: HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr',",
 "notified": true
 },
 "SBB Kamu İlanları": {
-"count": 57,
+"count": 58,
 "last": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
 "notified": true
 }
@@ -389,6 +389,7 @@
 "iskur:00009923933": "2026-12-02T18:43:06.345289+03:00",
 "iskur:00009923951": "2026-12-02T18:43:06.345289+03:00",
 "iskur:00009924055": "2026-12-02T18:43:06.345289+03:00",
+"iskur:00009924209": "2026-12-03T15:47:59.921439+03:00",
 "iskur:00009924221": "2026-12-02T18:43:06.345289+03:00",
 "iskur:00009924416": "2026-12-02T18:43:06.345289+03:00",
 "iskur:00009924437": "2026-12-02T18:43:06.345289+03:00",
@@ -657,6 +658,6 @@
 },
 "stats": {
 "matched": 0,
-"scanned": 2
+"scanned": 3
 }
 }
