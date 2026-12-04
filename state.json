@@ -1,12 +1,12 @@
 {
 "errors": {
 "Kariyer Kapısı": {
-"count": 67,
+"count": 68,
 "last": "ConnectTimeout: HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr',",
 "notified": true
 },
 "SBB Kamu İlanları": {
-"count": 67,
+"count": 68,
 "last": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
 "notified": true
 }
@@ -174,6 +174,16 @@
 "ig:2312517": "2026-12-03T10:20:59.270540+03:00",
 "ig:2312525": "2026-12-03T10:20:59.270540+03:00",
 "ig:2312531": "2026-12-03T10:20:59.270540+03:00",
+"ig:2314151": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314170": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314171": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314172": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314178": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314191": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314203": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314224": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314231": "2026-12-04T10:59:49.654766+03:00",
+"ig:2314232": "2026-12-04T10:59:49.654766+03:00",
 "iskur:00009909507": "2026-11-29T14:00:25.836514+03:00",
 "iskur:00009909672": "2026-11-29T14:00:25.836514+03:00",
 "iskur:00009909677": "2026-11-30T11:38:49.527941+03:00",
@@ -720,6 +730,6 @@
 },
 "stats": {
 "matched": 0,
-"scanned": 0
+"scanned": 10
 }
 }
