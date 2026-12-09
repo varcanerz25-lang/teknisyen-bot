@@ -1,12 +1,12 @@
 {
 "errors": {
 "Kariyer Kapısı": {
-"count": 157,
+"count": 158,
 "last": "ConnectTimeout: HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr',",
 "notified": true
 },
 "SBB Kamu İlanları": {
-"count": 157,
+"count": 158,
 "last": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
 "notified": true
 }
@@ -562,6 +562,7 @@
 "iskur:00009931151": "2026-12-08T18:33:33.255441+03:00",
 "iskur:00009931200": "2026-12-08T18:33:33.255441+03:00",
 "iskur:00009931201": "2026-12-08T18:33:33.255441+03:00",
+"iskur:00009931228": "2026-12-09T05:52:25.500870+03:00",
 "osym:/2024-ekpss-brans-bazinda-siralamalarin-guncellenmesi": "2026-11-29T14:00:25.836514+03:00",
 "osym:/2024kpss-lisans-on-lisans-ve-ortaogretim-brans-bazinda-siralamalarin-guncellenmesi-20260721110325703": "2026-11-29T14:00:25.836514+03:00",
 "osym:/2025dus-1-donem-uzmanlik-dali-degisikligi-icin-tercihlerin-alinmasi-20260511103353802": "2026-11-29T14:00:25.836514+03:00",
@@ -894,10 +895,22 @@
 "rg:20261208-4-6.pdf": "2026-12-08T00:53:11.050706+03:00",
 "rg:20261208-4-7.pdf": "2026-12-08T00:53:11.050706+03:00",
 "rg:20261208-4-8.pdf": "2026-12-08T00:53:11.050706+03:00",
-"rg:20261208-4-9.pdf": "2026-12-08T00:53:11.050706+03:00"
+"rg:20261208-4-9.pdf": "2026-12-08T00:53:11.050706+03:00",
+"rg:20261209-4-1.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-10.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-11.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-12.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-2.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-3.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-4.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-5.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-6.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-7.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-8.pdf": "2026-12-09T05:52:25.500870+03:00",
+"rg:20261209-4-9.pdf": "2026-12-09T05:52:25.500870+03:00"
 },
 "stats": {
 "matched": 12,
-"scanned": 35
+"scanned": 48
 }
 }
