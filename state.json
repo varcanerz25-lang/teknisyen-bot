@@ -1,14 +1,24 @@
 {
 "errors": {
 "Kariyer Kapısı": {
-"count": 177,
+"count": 178,
 "last": "ConnectTimeout: HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr',",
 "notified": true
 },
+"Resmî Gazete": {
+"count": 1,
+"last": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=45)",
+"notified": false
+},
 "SBB Kamu İlanları": {
-"count": 177,
-"last": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
+"count": 178,
+"last": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='kamuilan.sbb.gov.tr', port=443) at 0x7f64564f3e90>, 'C",
 "notified": true
+},
+"ÖSYM": {
+"count": 1,
+"last": "ConnectTimeout: HTTPSConnectionPool(host='www.osym.gov.tr', port=443): Max retries exceeded with url: /Duyurular/Index (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osym.gov.tr', port=443) at 0x7f64566667",
+"notified": false
 }
 },
 "init_sources": [
@@ -309,6 +319,9 @@
 "ig:2330438": "2026-12-18T09:59:06.284429+03:00",
 "ig:2330442": "2026-12-18T09:59:06.284429+03:00",
 "ig:2330446": "2026-12-18T09:59:06.284429+03:00",
+"ig:2330529": "2026-12-18T16:45:37.981684+03:00",
+"ig:2330543": "2026-12-18T16:45:37.981684+03:00",
+"ig:2330586": "2026-12-18T16:45:37.981684+03:00",
 "iskur:00009909507": "2026-11-29T14:00:25.836514+03:00",
 "iskur:00009909672": "2026-11-29T14:00:25.836514+03:00",
 "iskur:00009909677": "2026-11-30T11:38:49.527941+03:00",
@@ -1482,6 +1495,6 @@
 },
 "stats": {
 "matched": 0,
-"scanned": 0
+"scanned": 3
 }
 }
