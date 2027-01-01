@@ -1,12 +1,12 @@
 {
 "errors": {
 "Kariyer Kapısı": {
-"count": 235,
+"count": 236,
 "last": "ConnectTimeout: HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr',",
 "notified": true
 },
 "SBB Kamu İlanları": {
-"count": 235,
+"count": 236,
 "last": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
 "notified": true
 }
@@ -2174,10 +2174,19 @@
 "rg:20261231-4-96.pdf": "2026-12-31T05:55:57.235204+03:00",
 "rg:20261231-4-97.pdf": "2026-12-31T05:55:57.235204+03:00",
 "rg:20261231-4-98.pdf": "2026-12-31T05:55:57.235204+03:00",
-"rg:20261231-4-99.pdf": "2026-12-31T05:55:57.235204+03:00"
+"rg:20261231-4-99.pdf": "2026-12-31T05:55:57.235204+03:00",
+"rg:20270102-4-1.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-2.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-3.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-4.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-5.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-6.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-7.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-8.pdf": "2027-01-02T00:36:45.492476+03:00",
+"rg:20270102-4-9.pdf": "2027-01-02T00:36:45.492476+03:00"
 },
 "stats": {
 "matched": 0,
-"scanned": 0
+"scanned": 9
 }
 }
